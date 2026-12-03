@@ -1,0 +1,15 @@
+{
+  "Score": 5,
+  "Goals": [
+    {
+      "Type": "simple",
+      "Name": "complete wdd assignmert today Nov 29,2026",
+      "Description": "complete wdd assignment today",
+      "Points": 5,
+      "IsComplete": true,
+      "TargetCount": 0,
+      "CompletedCount": 0,
+      "BonusPoints": 0
+    }
+  ]
+}
